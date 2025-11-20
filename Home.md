@@ -25,3 +25,5 @@ Welcome to the tottori-rails.github.io wiki!
   * 13:00-17:00
 * スケジュール
   * TBD
+* 参考(初回)
+  * TBD
