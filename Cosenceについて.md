@@ -19,7 +19,10 @@
 Cosence の登録は Google ログインでの登録です。
 以下の URL が招待リンクです。
 
-https://scrapbox.io/projects/tottori-rails/invitations/50a0296cc59867c20e80d6fcce86612e
+⬇️  
+https://scrapbox.io/projects/tottori-rails/invitations/50a0296cc59867c20e80d6fcce86612e  
+⬆️  
+
 <img width="792" height="364" alt="{D8EB0745-485B-4362-98D4-19C2915BE7B5}" src="https://github.com/user-attachments/assets/ea27aeec-5c7a-4e22-b1e1-2913dfc5cef4" />
 
 #### 自分のページ
